@@ -1,6 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,8 +9,8 @@
     <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
     <link rel="shortcut icon" href="img/logo.png" type="image/x-icon">
 </head>
-
 <body>
+    <!-- INICIO DEL HEADER -->
     <header class="headerRutas" id="inicio">
         <div class="navegacion">
             <div class="containerNav">
@@ -19,6 +18,7 @@
                     <img class="logoImagen" src="img/logo.png" alt="Imagen del logo de Trails">
                 </div>
                 <nav>
+                    <!-- NAVEGACION -->
                     <ul class="opcionNav">
                         <li class="navLink"><a href="#">INICIO</a></li>
                         <li class="navLink"><a href="#rutas">RUTAS</a></li>
@@ -34,6 +34,7 @@
                 </div>
             </div>
         </div>
+        <!-- INFORMACION DE LAS RUTAS -->
         <div class="contenidoHeadeR padinHeader">
             <p class="etiqueta">RUTAS · MTB · DESAFÍOS</p>
             <h1>Descubre todo lo que ofrece <span class="destacada">nuestra región.</span></h1>
@@ -59,6 +60,7 @@
                     en diferentes terrenos y niveles de exigencia. Puedes elegir participar en una sola etapa o
                     completar las cuatro jornadas de competencia. ¡Tú decides hasta dónde quieres llegar!</p>
                 <article class="rutasIm">
+                    <!-- ETAPAS DE LAS RUTAS -->
                     <div class="cardRuta">
                         <div class="encabezado">
                             <h3>Etapa1</h3>
@@ -87,9 +89,11 @@
                         </div>
                         <img src="img/ruta1.jpg" alt="">
                     </div>
+                    <!-- FIN DE LAS RUTAS -->
                 </article>
             </article>
         </section>
+        <!-- TIPO DE PAQUETES DE LAS RUTAS -->
         <section class="paquetesR" id="paquetes">
             <article class="container">
                 <h2>Elige tu próximo <span class="destacada">desafío</span></h2>
@@ -132,21 +136,19 @@
                             competencia y disfruta de una experiencia completa de ciclismo de montaña por la Zona de Los
                             Santos.</p>
                     </div>
-
+                    <!-- FIN DE LOS PAQUETES -->
                 </article>
             </article>
         </section>
+        <!-- FORMULARIO -->
         <section class="Inscribirse" id="inscribirse">
             <article class="container">
-
                 <form action="" method="POST" class="inscriForm" id="contactForm">
                     <h2>Inscribete</h2>
-
                     <div class="formGroup">
                         <label for="name">Nombre completo</label>
                         <input type="text" id="name" name="name" placeholder="Su nombre" required>
                     </div>
-
                     <div class="formGroup">
                         <label for="email">Correo</label>
                         <input type="email" id="email" name="email" placeholder="sucorreo@email.com" required>
@@ -169,8 +171,8 @@
                             <option value="etapa-4">Paquete Etapa 4</option>
                             <option value="completo">Paquete Completo (4 etapas)</option>
                         </select>
+                        <!-- FIN DEL FORMULARIO -->
                     </div>
-
                     <button type="submit" class="botonSectionN btnSecundario" id="botonForm">
                         Inscribirse
                     </button>
@@ -178,10 +180,9 @@
             </article>
         </section>
     </main>
+    <!-- INICIO DEL FOOTER -->
     <footer class="footer">
-
         <div class="container">
-
             <div class="footerContenido">
                 <div class="footerBrand">
                     <img src="img/logo.png" alt="SantosTrails Logo">
@@ -192,35 +193,29 @@
                     <a href="#paquetes">Paquetes</a>
                     <a href="#inscribirse">Inscribirse</a>
                 </div>
-
-                <!-- Contacto -->
+                <!-- CONTACTO -->
                 <div class="footerContacto">
                     <p>
                         <i class='bx bxs-phone'></i>
                         +506 2000-8888
                     </p>
-
                     <p>
                         <i class='bx bx-map'></i>
                         San José, Costa Rica
                     </p>
-
                     <p>
                         <i class='bx bxl-instagram'></i>
                         @SantosTrails
                     </p>
                 </div>
-
             </div>
-
             <div class="footerBottom">
                 <p>© 2026 Trails Los Santos, Designed & Developed by Marian</p>
             </div>
-
+            <!-- FIN DEL FOOTER -->
         </div>
-
     </footer>
+    <!-- CARRUSELES -->
     <script src="js/menu.js"></script>
 </body>
-
 </html>
